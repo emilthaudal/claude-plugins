@@ -1,0 +1,4 @@
+{
+  "description": "The guards hooks module",
+  "modules": ["./register.ts"]
+}

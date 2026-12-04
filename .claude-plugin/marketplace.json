@@ -1,7 +1,9 @@
 {
   "name": "emil-plugins",
   "description": "Emil's Claude Code plugins and mods",
-  "owner": { "name": "emilthaudal" },
+  "owner": {
+    "name": "emilthaudal"
+  },
   "plugins": [
     {
       "name": "readable",
@@ -12,6 +14,11 @@
       "name": "gh-account",
       "source": "./gh-account",
       "description": "Runs gh and git network commands as the GitHub account for their directory or org, with no gh auth switch"
+    },
+    {
+      "name": "guards",
+      "source": "./guards",
+      "description": "Refuses printing secrets, taking over the screen, hand-written Claude attribution and partial merges of a PR stack"
     }
   ]
 }

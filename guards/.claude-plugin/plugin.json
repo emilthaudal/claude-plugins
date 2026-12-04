@@ -1,0 +1,16 @@
+{
+  "name": "guards",
+  "version": "0.1.0",
+  "description": "Refuses commands that print secrets, take over the screen, add Claude attribution, or merge a whole PR stack by accident; tells a Fable session to say so once",
+  "author": {
+    "name": "emilthaudal"
+  },
+  "userConfig": {
+    "githubAccounts": {
+      "type": "string",
+      "title": "GitHub accounts for stack lookups",
+      "description": "Comma-separated <org>=<gh login>, and *=<login> for every other org, used to read a repo's PR stacks before a Conveyor merge. Empty: the active gh account.",
+      "default": ""
+    }
+  }
+}

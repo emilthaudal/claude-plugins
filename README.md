@@ -8,6 +8,7 @@ Mods for Claude Code: plugins of function hooks that change how the terminal loo
 | --- | --- |
 | [readable](readable/README.md) | Draws replies and prompts as styled Markdown, with solid panels for code, quotes, prompts and pastes |
 | [gh-account](gh-account/README.md) | Runs `gh` and git network commands as the right GitHub account for the folder or org, with no `gh auth switch` |
+| [guards](guards/README.md) | Refuses commands that print secrets, take over the screen, add Claude attribution by hand, or merge more of a PR stack than was named |
 
 ## Install
 
